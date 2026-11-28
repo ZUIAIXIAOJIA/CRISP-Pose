@@ -1,6 +1,6 @@
 # Dataset format
 
-This document describes the self-collected dataset used by CRISP-Pose. Download the shared `mlposedata` folder from [Baidu Netdisk](https://pan.baidu.com/s/1L7YbatDlPH00cRYN1QSUkQ?pwd=5ax7), using access code **`5ax7`**, and retain its directory structure.
+This document describes the self-collected dataset used by CRISP-Pose. Dataset access is temporarily closed. Metadata and fixed evaluation splits remain public; a download link will be announced when access reopens.
 
 ## Download layout and benchmark scope
 

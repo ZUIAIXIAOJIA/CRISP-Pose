@@ -44,8 +44,6 @@ The 30 pose slots are not the CSI packet rate. CSI is recorded at its packet tim
 | `wave` | Waving | 199 |
 | **Total** | | **1,392** |
 
-![Collection environment](docs/assets/collection.jpg)
-
 The metadata and split files in this repository cover the 1,392 clips used in the paper. The study evaluates PerceptAlign Scene4 separately; third-party Scene4 recordings are not included in this release.
 
 ## Download and release status
@@ -54,11 +52,11 @@ The metadata and split files in this repository cover the 1,392 clips used in th
 |---|---|
 | Dataset description and clip metadata | Included in this repository |
 | Fixed LOLO and LOSO split files | Included in this repository |
-| CSI and pose dataset | [Download from Baidu Netdisk](https://pan.baidu.com/s/1L7YbatDlPH00cRYN1QSUkQ?pwd=5ax7), access code: **`5ax7`** |
+| CSI and pose dataset | Access temporarily closed |
 | Training, inference, and evaluation code | To be released upon paper acceptance |
 | Model checkpoints | Release details to be announced |
 
-**Dataset download:** [Baidu Netdisk](https://pan.baidu.com/s/1L7YbatDlPH00cRYN1QSUkQ?pwd=5ax7) · **Access code: `5ax7`** · Shared folder: `mlposedata`.
+**Dataset access is temporarily closed.** Metadata and fixed evaluation splits remain public. A download link will be announced when access reopens.
 
 Keep the downloaded directory structure intact. The shared collection retains 1,600 raw clips, including walk and clips outside the paper benchmark. The paper uses only the **1,392 clips** in `metadata/clips.json`. Full-frame pose annotations are provided for 1,598 raw clips, and the prepared `cache30/` representation covers the 1,392 benchmark clips. See `README_CRISP-Pose.md` and `DATA_FORMAT_CRISP-Pose.md` inside the download for file paths, synchronization, and scale conventions.
 

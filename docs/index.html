@@ -24,8 +24,8 @@
     <h1>CRISP-Pose</h1>
     <p class="subtitle">WiFi Knows What and When, Not How</p>
     <p class="lede">Recognize the action and rhythm from CSI. Generate motion with a human motion prior. Guide its timing with a physical consistency objective.</p>
-    <div class="buttons"><a class="button primary" href="https://pan.baidu.com/s/1L7YbatDlPH00cRYN1QSUkQ?pwd=5ax7">Download dataset</a><a class="button" href="#download">Access code &amp; details</a><a class="button" href="https://github.com/ZUIAIXIAOJIA/CRISP-Pose">GitHub</a></div>
-    <p class="status">The dataset is available on Baidu Netdisk · Access code: <strong>5ax7</strong>. Metadata and fixed splits are also available on GitHub. Model code will be released upon paper acceptance.</p>
+    <div class="buttons"><a class="button primary" href="#dataset">Explore the dataset</a><a class="button" href="#download">Access status</a><a class="button" href="https://github.com/ZUIAIXIAOJIA/CRISP-Pose">GitHub</a></div>
+    <p class="status">Dataset access is temporarily closed. Metadata and fixed splits remain public on GitHub. Model code will be released upon paper acceptance.</p>
   </div>
 </header>
 <main>
@@ -39,12 +39,11 @@
     <h2>A paired WiFi and human pose dataset</h2>
     <p>Five participants perform seven daily actions at four locations in two facing directions. An Intel WiFi Link 5300 transmitter and two receivers record CSI in the 5 GHz band at approximately 600 packets per second per link. Pose annotations contain 16 joints and are extracted from synchronized monocular video using WHAM.</p>
     <div class="grid"><div class="card"><h3>Daily actions</h3><p>Picking up, sitting, sit-to-stand, standing, stepping in place, stretching, and waving. The formal dataset contains 1,392 clips of approximately 5–6 seconds each.</p></div><div class="card"><h3>Timestamps and validity masks</h3><p>The prepared representation contains 30 sampled pose slots per clip. CSI remains associated with packet timestamps; local time windows connect the two modalities.</p></div></div>
-    <figure class="figure setup"><img src="assets/collection.jpg" alt="Indoor collection environment for the self-collected CRISP-Pose dataset." loading="lazy" width="640" height="640"><figcaption>Self-collected dataset acquisition environment.</figcaption></figure>
     <p class="muted">This release covers the self-collected dataset. PerceptAlign Scene4 is evaluated separately in the study and is not redistributed here.</p>
   </section>
   <section id="download">
     <h2>Download and release status</h2>
-    <div class="table-wrap"><table><thead><tr><th scope="col">Resource</th><th scope="col">Availability</th></tr></thead><tbody><tr><td>Dataset description and metadata</td><td><a href="https://github.com/ZUIAIXIAOJIA/CRISP-Pose/tree/main/metadata">View metadata</a></td></tr><tr><td>Four LOLO and five LOSO splits</td><td><a href="https://github.com/ZUIAIXIAOJIA/CRISP-Pose/tree/main/splits">View fixed splits</a></td></tr><tr><td>CSI and pose dataset</td><td><a href="https://pan.baidu.com/s/1L7YbatDlPH00cRYN1QSUkQ?pwd=5ax7">Baidu Netdisk</a> · Access code: <strong>5ax7</strong></td></tr><tr><td>Model training, inference, and evaluation code</td><td>Upon paper acceptance</td></tr></tbody></table></div>
+    <div class="table-wrap"><table><thead><tr><th scope="col">Resource</th><th scope="col">Availability</th></tr></thead><tbody><tr><td>Dataset description and metadata</td><td><a href="https://github.com/ZUIAIXIAOJIA/CRISP-Pose/tree/main/metadata">View metadata</a></td></tr><tr><td>Four LOLO and five LOSO splits</td><td><a href="https://github.com/ZUIAIXIAOJIA/CRISP-Pose/tree/main/splits">View fixed splits</a></td></tr><tr><td>CSI and pose dataset</td><td>Access temporarily closed</td></tr><tr><td>Model training, inference, and evaluation code</td><td>Upon paper acceptance</td></tr></tbody></table></div>
     <p class="muted" style="margin-top:17px">Download the shared <code>mlposedata</code> folder and keep its directory structure intact. The collection retains 1,600 raw clips, including walk; the paper benchmark uses the 1,392 clips listed in <code>metadata/clips.json</code>. Full-frame poses cover 1,598 raw clips, and <code>cache30/</code> covers the benchmark clips. File and synchronization instructions are included in the download.</p>
   </section>
   <section id="protocols">
