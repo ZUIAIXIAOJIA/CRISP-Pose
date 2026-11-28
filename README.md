@@ -54,11 +54,13 @@ The metadata and split files in this repository cover the 1,392 clips used in th
 |---|---|
 | Dataset description and clip metadata | Included in this repository |
 | Fixed LOLO and LOSO split files | Included in this repository |
-| CSI and pose data archives | Download link to be added |
+| CSI and pose dataset | [Download from Baidu Netdisk](https://pan.baidu.com/s/1L7YbatDlPH00cRYN1QSUkQ?pwd=5ax7), access code: **`5ax7`** |
 | Training, inference, and evaluation code | To be released upon paper acceptance |
 | Model checkpoints | Release details to be announced |
 
-**The data archives are not downloadable from this repository yet.** This page will be updated when the download is available. Data-use terms will accompany the archives.
+**Dataset download:** [Baidu Netdisk](https://pan.baidu.com/s/1L7YbatDlPH00cRYN1QSUkQ?pwd=5ax7) · **Access code: `5ax7`** · Shared folder: `mlposedata`.
+
+Keep the downloaded directory structure intact. The shared collection retains 1,600 raw clips, including walk and clips outside the paper benchmark. The paper uses only the **1,392 clips** in `metadata/clips.json`. Full-frame pose annotations are provided for 1,598 raw clips, and the prepared `cache30/` representation covers the 1,392 benchmark clips. See `README_CRISP-Pose.md` and `DATA_FORMAT_CRISP-Pose.md` inside the download for file paths, synchronization, and scale conventions.
 
 ## Evaluation protocols
 
