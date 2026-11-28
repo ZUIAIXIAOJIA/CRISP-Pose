@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="CRISP-Pose: physics-guided recognize-then-generate for 3D human motion from commodity WiFi. Dataset description and fixed evaluation splits.">
+  <title>CRISP-Pose · WiFi Knows What and When, Not How</title>
+  <style>
+    :root{--ink:#182b3a;--sub:#52616c;--blue:#0072b2;--line:#dfe6eb;--wash:#f3f7fa}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;color:var(--ink);background:#fff;font-family:Arial,Helvetica,sans-serif;line-height:1.65}
+    a{color:var(--blue);text-underline-offset:3px}header,main,footer{max-width:1040px;margin:auto;padding:0 28px}
+    nav{display:flex;justify-content:space-between;gap:20px;align-items:center;padding:23px 0;border-bottom:1px solid var(--line)}nav strong{letter-spacing:.04em}nav div{display:flex;gap:24px}nav a{text-decoration:none;font-size:14px}
+    .hero{text-align:center;padding:72px 0 40px}.kicker{color:var(--blue);font-size:13px;font-weight:700;letter-spacing:.15em;text-transform:uppercase}h1{font-size:62px;line-height:1.05;letter-spacing:-.045em;margin:15px 0 20px}h2{font-size:27px;line-height:1.3;letter-spacing:-.025em;margin:0 0 20px}h3{font-size:17px;margin:0 0 8px}.subtitle{font-size:26px;line-height:1.35;max-width:790px;margin:0 auto 18px}.lede{max-width:730px;color:var(--sub);margin:0 auto 25px}.buttons{display:flex;justify-content:center;gap:12px;flex-wrap:wrap}.button{display:inline-block;border:1px solid var(--line);border-radius:7px;padding:10px 19px;text-decoration:none;font-size:14px}.primary{background:var(--blue);border-color:var(--blue);color:white}
+    .status{max-width:790px;margin:27px auto 0;padding:13px 20px;background:var(--wash);border-radius:7px;color:var(--sub);font-size:14px}.stats{display:grid;grid-template-columns:repeat(4,1fr);margin:5px 0 38px;border:1px solid var(--line);border-radius:10px}.stat{text-align:center;padding:22px 12px}.stat+.stat{border-left:1px solid var(--line)}.stat strong{display:block;font-size:28px;line-height:1.3}.stat span{font-size:13px;color:var(--sub)}
+    section{padding:39px 0;border-bottom:1px solid var(--line)}p{margin:0 0 17px}.figure{margin:22px 0;background:white;border:1px solid var(--line);border-radius:10px;padding:20px}.figure img{display:block;width:100%;height:auto}.figure figcaption{font-size:13px;color:var(--sub);margin-top:15px}.setup img{max-width:440px;margin:auto}.grid{display:grid;grid-template-columns:1fr 1fr;gap:25px}.card{border:1px solid var(--line);border-radius:9px;padding:23px}.card p{font-size:14px;color:var(--sub);margin-bottom:0}.table-wrap{overflow-x:auto}table{width:100%;border-collapse:collapse;font-size:14px}th,td{text-align:left;padding:11px 15px;border-bottom:1px solid var(--line)}th{background:var(--wash);font-weight:600}.muted{font-size:14px;color:var(--sub)}code{background:var(--wash);padding:2px 5px;border-radius:3px;font-size:.91em}footer{padding-top:30px;padding-bottom:40px;font-size:13px;color:var(--sub)}a:focus-visible{outline:3px solid #e69f00;outline-offset:4px}
+    @media(max-width:650px){header,main,footer{padding-left:20px;padding-right:20px}nav{align-items:flex-start}nav div{gap:12px;flex-wrap:wrap;justify-content:flex-end}h1{font-size:45px}.hero{padding-top:50px}.subtitle{font-size:21px}.stats{grid-template-columns:1fr 1fr}.stat:nth-child(3){border-left:0;border-top:1px solid var(--line)}.stat:nth-child(4){border-top:1px solid var(--line)}.grid{grid-template-columns:1fr}.figure{padding:10px}h2{font-size:24px}}
+  </style>
+</head>
+<body>
+<header>
+  <nav aria-label="Main navigation"><strong>CRISP-Pose</strong><div><a href="#overview">Overview</a><a href="#dataset">Dataset</a><a href="#download">Download</a><a href="#protocols">Protocols</a></div></nav>
+  <div class="hero">
+    <div class="kicker">Commodity WiFi · 3D human motion</div>
+    <h1>CRISP-Pose</h1>
+    <p class="subtitle">WiFi Knows What and When, Not How</p>
+    <p class="lede">Recognize the action and rhythm from CSI. Generate motion with a human motion prior. Guide its timing with a physical consistency objective.</p>
+    <div class="buttons"><a class="button primary" href="#dataset">Explore the dataset</a><a class="button" href="#download">Release status</a><a class="button" href="https://github.com/ZUIAIXIAOJIA/CRISP-Pose">GitHub</a></div>
+    <p class="status">Dataset metadata and fixed splits are available in the repository. Data archive download is being prepared. Model code will be released upon paper acceptance.</p>
+  </div>
+</header>
+<main>
+  <div class="stats" aria-label="Dataset at a glance"><div class="stat"><strong>1,392</strong><span>paired clips</span></div><div class="stat"><strong>5</strong><span>participants</span></div><div class="stat"><strong>4</strong><span>locations</span></div><div class="stat"><strong>7</strong><span>actions</span></div></div>
+  <section id="overview">
+    <h2>Observation and prior, with distinct roles</h2>
+    <p>Commodity WiFi provides motion cues while leaving uncertainty about individual joint details. CRISP-Pose extracts action, facing, and rhythm cues from CSI, then uses a conditional diffusion model to generate a skeleton sequence in the body frame. During sampling, parameter-free physics-consistency guidance encourages whole-body speed to follow the temporal fluctuations of the measured motion energy.</p>
+    <figure class="figure"><img src="assets/overview.png" alt="Direct regression averages uncertain motion details, whereas CRISP-Pose combines CSI cues with a motion prior." width="1705" loading="eager"><figcaption>CSI supplies action and rhythm cues; the motion prior supplies concrete motion realizations.</figcaption></figure>
+  </section>
+  <section id="dataset">
+    <h2>A paired WiFi and human pose dataset</h2>
+    <p>Five participants perform seven daily actions at four locations in two facing directions. An Intel WiFi Link 5300 transmitter and two receivers record CSI in the 5 GHz band at approximately 600 packets per second per link. Pose annotations contain 16 joints and are extracted from synchronized monocular video using WHAM.</p>
+    <div class="grid"><div class="card"><h3>Daily actions</h3><p>Picking up, sitting, sit-to-stand, standing, stepping in place, stretching, and waving. The formal dataset contains 1,392 clips of approximately 5–6 seconds each.</p></div><div class="card"><h3>Timestamps and validity masks</h3><p>The prepared representation contains 30 sampled pose slots per clip. CSI remains associated with packet timestamps; local time windows connect the two modalities.</p></div></div>
+    <figure class="figure setup"><img src="assets/collection.jpg" alt="Indoor collection environment for the self-collected CRISP-Pose dataset." loading="lazy" width="640" height="640"><figcaption>Self-collected dataset acquisition environment.</figcaption></figure>
+    <p class="muted">This release covers the self-collected dataset. PerceptAlign Scene4 is evaluated separately in the study and is not redistributed here.</p>
+  </section>
+  <section id="download">
+    <h2>Download and release status</h2>
+    <div class="table-wrap"><table><thead><tr><th scope="col">Resource</th><th scope="col">Availability</th></tr></thead><tbody><tr><td>Dataset description and metadata</td><td><a href="https://github.com/ZUIAIXIAOJIA/CRISP-Pose/tree/main/metadata">View metadata</a></td></tr><tr><td>Four LOLO and five LOSO splits</td><td><a href="https://github.com/ZUIAIXIAOJIA/CRISP-Pose/tree/main/splits">View fixed splits</a></td></tr><tr><td>CSI and pose archives</td><td>Download link to be added</td></tr><tr><td>Model training, inference, and evaluation code</td><td>Upon paper acceptance</td></tr></tbody></table></div>
+    <p class="muted" style="margin-top:17px">Data-use terms and archive extraction instructions will accompany the dataset download. The archives are not yet available from this page.</p>
+  </section>
+  <section id="protocols">
+    <h2>Fixed evaluation protocols</h2>
+    <div class="grid"><div class="card"><h3>Cross-location · LOLO</h3><p>Four folds, each holding out one complete location. Every split supplies training, validation, and test clip IDs.</p></div><div class="card"><h3>Cross-user · LOSO</h3><p>Five folds, each holding out one complete participant. Training statistics are fitted without the test participant.</p></div></div>
+    <p style="margin-top:20px"><a href="https://github.com/ZUIAIXIAOJIA/CRISP-Pose/blob/main/docs/data-format.md">Read the data format and coordinate conventions →</a></p>
+  </section>
+  <section id="paper"><h2>Paper</h2><p><em>WiFi Knows What and When, Not How: Physics-Guided Recognize-then-Generate for Realistic 3D Human Motion</em></p><p class="muted">Paper link, author information, and citation details will be added when available.</p></section>
+</main>
+<footer>CRISP-Pose · Questions about the dataset? <a href="https://github.com/ZUIAIXIAOJIA/CRISP-Pose/issues">Open an issue.</a> · <a href="https://github.com/ZUIAIXIAOJIA/CRISP-Pose/blob/main/README.zh-CN.md" lang="zh-CN">中文说明</a></footer>
+</body>
+</html>

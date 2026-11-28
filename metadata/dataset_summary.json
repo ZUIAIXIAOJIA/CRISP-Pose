@@ -1,0 +1,81 @@
+{
+  "clips": 1392,
+  "participants": 5,
+  "locations": 4,
+  "actions": 7,
+  "facing_directions": 2,
+  "action_counts": {
+    "pickup": 196,
+    "sit": 200,
+    "sitstand": 200,
+    "stand": 200,
+    "step": 198,
+    "stretch": 199,
+    "wave": 199
+  },
+  "splits": [
+    {
+      "protocol": "lolo",
+      "fold": "A",
+      "train": 834,
+      "val": 210,
+      "test": 348
+    },
+    {
+      "protocol": "lolo",
+      "fold": "B",
+      "train": 835,
+      "val": 210,
+      "test": 347
+    },
+    {
+      "protocol": "lolo",
+      "fold": "C",
+      "train": 832,
+      "val": 210,
+      "test": 350
+    },
+    {
+      "protocol": "lolo",
+      "fold": "D",
+      "train": 835,
+      "val": 210,
+      "test": 347
+    },
+    {
+      "protocol": "loso",
+      "fold": "S01",
+      "train": 888,
+      "val": 224,
+      "test": 280
+    },
+    {
+      "protocol": "loso",
+      "fold": "S02",
+      "train": 889,
+      "val": 224,
+      "test": 279
+    },
+    {
+      "protocol": "loso",
+      "fold": "S03",
+      "train": 891,
+      "val": 224,
+      "test": 277
+    },
+    {
+      "protocol": "loso",
+      "fold": "S04",
+      "train": 888,
+      "val": 224,
+      "test": 280
+    },
+    {
+      "protocol": "loso",
+      "fold": "S05",
+      "train": 892,
+      "val": 224,
+      "test": 276
+    }
+  ]
+}

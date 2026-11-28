@@ -1,0 +1,91 @@
+{
+  "joint_count": 16,
+  "joint_names": [
+    "Pelvis",
+    "RHip",
+    "RKnee",
+    "RAnkle",
+    "LHip",
+    "LKnee",
+    "LAnkle",
+    "Spine",
+    "Thorax",
+    "Nose",
+    "LShoulder",
+    "LElbow",
+    "LWrist",
+    "RShoulder",
+    "RElbow",
+    "RWrist"
+  ],
+  "root_joint": 0,
+  "coordinate_frame": "camera: x right, y down, z forward; root relative",
+  "units": "metres",
+  "gravity": [
+    0.011868596850065498,
+    -0.9970525186438745,
+    -0.07579849256230059
+  ],
+  "skeleton_tree_edges": [
+    [
+      "Pelvis",
+      "RHip"
+    ],
+    [
+      "RHip",
+      "RKnee"
+    ],
+    [
+      "RKnee",
+      "RAnkle"
+    ],
+    [
+      "Pelvis",
+      "LHip"
+    ],
+    [
+      "LHip",
+      "LKnee"
+    ],
+    [
+      "LKnee",
+      "LAnkle"
+    ],
+    [
+      "Pelvis",
+      "Spine"
+    ],
+    [
+      "Spine",
+      "Thorax"
+    ],
+    [
+      "Thorax",
+      "Nose"
+    ],
+    [
+      "Thorax",
+      "LShoulder"
+    ],
+    [
+      "LShoulder",
+      "LElbow"
+    ],
+    [
+      "LElbow",
+      "LWrist"
+    ],
+    [
+      "Thorax",
+      "RShoulder"
+    ],
+    [
+      "RShoulder",
+      "RElbow"
+    ],
+    [
+      "RElbow",
+      "RWrist"
+    ]
+  ]
+}

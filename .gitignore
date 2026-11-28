@@ -1,0 +1,14 @@
+.DS_Store
+Thumbs.db
+__pycache__/
+*.pyc
+*.npz
+*.pt
+*.pth
+*.zip
+*.7z
+*.tar
+*.tar.gz
+*.mp4
+*.avi
+*.dat
